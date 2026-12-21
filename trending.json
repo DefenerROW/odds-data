@@ -1,7 +1,23 @@
 {
   "v": 1,
-  "generated_at": "2026-12-21T16:27:10Z",
+  "generated_at": "2026-12-21T22:33:32Z",
   "items": [
+    {
+      "label": "2028 GOP nominee",
+      "query": "Who is favored to win the 2028 Republican presidential nomination?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/PredictionMarkets/comments/1yln3xa/vance_and_rubio_are_tied_at_25_for_the_2028_gop/",
+      "expires": "2027-01-31",
+      "note": "Dec 21 snapshot: Polymarket/Kalshi have Vance ~29-31% and Rubio ~21-23%."
+    },
+    {
+      "label": "US-India trade deal",
+      "query": "What are the odds of a signed US-India trade deal before 2027?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/Polymarket/comments/1ylm7bb/indias_trade_deal_with_the_us_will_slip_into_2027/",
+      "expires": "2027-01-01",
+      "note": "Dec 21 snapshot: Polymarket prices a signed deal before Dec 31 around 3-10%."
+    },
     {
       "label": "Fed hike in Jan 2027",
       "query": "What are the odds of a Fed rate hike in January 2027?",
