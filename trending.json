@@ -1,23 +1,7 @@
 {
   "v": 1,
-  "generated_at": "2026-12-21T16:23:54Z",
+  "generated_at": "2026-12-21T16:27:10Z",
   "items": [
-    {
-      "label": "US recession in 2027",
-      "query": "What are the odds of a US recession in 2027?",
-      "kind": "market",
-      "source_url": "https://www.reddit.com/r/Polymarket/comments/1ynw7qu/im_becoming_more_worried_about_a_us_recession_in/",
-      "expires": "2027-01-15",
-      "note": "Prediction markets price a 2027 US recession around 28–30% (Dec 18, 2026 snapshot)."
-    },
-    {
-      "label": "Melanoma vaccine by 2027",
-      "query": "What are the odds of FDA approval for a personalized melanoma vaccine by end of 2027?",
-      "kind": "market",
-      "source_url": "https://www.reddit.com/r/Polymarket/comments/1yo2tlj/a_personalized_skin_cancer_vaccine_could_finally/",
-      "expires": "2027-01-15",
-      "note": "Polymarket prices FDA approval by end of 2027 around 64% after Phase 3 data, with timeline risk driving the No side."
-    },
     {
       "label": "Fed hike in Jan 2027",
       "query": "What are the odds of a Fed rate hike in January 2027?",
@@ -33,6 +17,22 @@
       "source_url": "https://www.reddit.com/r/Polymarket/comments/1yn2ytq/",
       "expires": "2027-01-01",
       "note": "Polymarket priced Anthropic hitting a $2.25T valuation by Dec 31 around 16% (Dec 21, 2026 snapshot)."
+    },
+    {
+      "label": "US recession in 2027",
+      "query": "What are the odds of a US recession in 2027?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/Polymarket/comments/1ynw7qu/im_becoming_more_worried_about_a_us_recession_in/",
+      "expires": "2027-01-15",
+      "note": "Prediction markets price a 2027 US recession around 28–30% (Dec 18, 2026 snapshot)."
+    },
+    {
+      "label": "Melanoma vaccine by 2027",
+      "query": "What are the odds of FDA approval for a personalized melanoma vaccine by end of 2027?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/Polymarket/comments/1yo2tlj/a_personalized_skin_cancer_vaccine_could_finally/",
+      "expires": "2027-01-15",
+      "note": "Polymarket prices FDA approval by end of 2027 around 64% after Phase 3 data, with timeline risk driving the No side."
     }
   ]
 }
