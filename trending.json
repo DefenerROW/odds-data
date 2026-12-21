@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated_at": "2026-12-19T02:56:02Z",
+  "generated_at": "2026-12-21T16:23:54Z",
   "items": [
     {
       "label": "US recession in 2027",
@@ -17,6 +17,22 @@
       "source_url": "https://www.reddit.com/r/Polymarket/comments/1yo2tlj/a_personalized_skin_cancer_vaccine_could_finally/",
       "expires": "2027-01-15",
       "note": "Polymarket prices FDA approval by end of 2027 around 64% after Phase 3 data, with timeline risk driving the No side."
+    },
+    {
+      "label": "Fed hike in Jan 2027",
+      "query": "What are the odds of a Fed rate hike in January 2027?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/stocks/comments/1ypgdvy/",
+      "expires": "2027-01-28",
+      "note": "Kalshi priced a 25bp hike at the Jan 27 meeting around 85% (Dec 21, 2026 snapshot)."
+    },
+    {
+      "label": "Anthropic $2.25T by year-end",
+      "query": "What are the odds Anthropic hits a $2.25T valuation by the end of 2026?",
+      "kind": "market",
+      "source_url": "https://www.reddit.com/r/Polymarket/comments/1yn2ytq/",
+      "expires": "2027-01-01",
+      "note": "Polymarket priced Anthropic hitting a $2.25T valuation by Dec 31 around 16% (Dec 21, 2026 snapshot)."
     }
   ]
 }
